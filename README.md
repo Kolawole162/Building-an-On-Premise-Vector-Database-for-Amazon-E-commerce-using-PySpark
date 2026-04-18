@@ -1,0 +1,2 @@
+# Ingesting unstructured Amazon E-commerce data using PySpark
+A production-grade Data Engineering pipeline implementing a Medallion Architecture to architect a Semantic Search foundation. This project demonstrates how to ingest unstructured Amazon E-commerce data using PySpark, resolve complex Memory and Schema bottlenecks, and apply Recursive Semantic Chunking to transform raw reviews into mathematical vectors stored in a PostgreSQL (pgvector) infrastructure. Designed to showcase scalable AI-readiness and robust feature engineering.
